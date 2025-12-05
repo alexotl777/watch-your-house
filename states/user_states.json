@@ -1,0 +1,16 @@
+{
+  "401082878": {
+    "step": "owner_menu",
+    "temp": {
+      "url_avito": "https://www.avito.ru/moskva/kvartiry/sdam/na_dlitelnyy_srok-ASgBAgICAkSSA8gQ8AeQUg?cd=1&context=H4sIAAAAAAAA_wEjANz_YToxOntzOjg6ImZyb21QYWdlIjtzOjc6ImNhdGFsb2ciO312FITcIwAAAA&f=ASgBAQECA0SSA8gQ8AeQUugW6PwBA0DMCKSYWaKsAaCsAZ6sAZysAZZZlFmSWZBZjlnswQ0khs85hM850vsONIbr4wKE6~MCgOvjAgJF6AcVeyJmcm9tIjozMiwidG8iOm51bGx9xpoMFXsiZnJvbSI6MCwidG8iOjUxMDAwfQ&footWalkingMetro=15&metro=1-2-3-4-6-7-9-10-11-12-13-16-18-20-21-22-25-26-27-28-30-31-32-34-39-40-41-42-43-44-45-48-49-50-51-52-54-55-56-57-58-59-60-61-62-64-66-67-68-69-70-72-73-75-76-79-80-81-82-84-85-86-87-89-90-91-92-94-95-96-97-99-101-102-104-106-107-108-109-110-111-112-113-114-116-117-118-119-121-122-123-124-126-129-130-131-132-134-137-138-139-140-141-143-144-145-151-152-1004-1005-1006-1007-2001-2002-2152-2154-2155-2157-2162-2163-2173-2185-2186-2187-2193-2194-2195-2199-2205-2222-2223-2224-2225-2226-2227-2228-2229-2230-2233-2234",
+      "url_cian": "https://www.cian.ru/cat.php?currency=2&deal_type=rent&engine_version=2&foot_min=16&maxprice=52000&minarea=32&offer_type=flat&only_foot=2&region=1&repair%5B0%5D=2&repair%5B1%5D=3&repair%5B2%5D=4&rfgr=1&room1=1&room2=1&sort=creation_date_desc&totime=-2&type=4&wm=1",
+      "url_yandex": "https://realty.yandex.ru/moskva/snyat/kvartira/1,2-komnatnie/?priceMax=55000&mapPolygon=55.73559%2C37.41841%3B55.74503%2C37.45069%3B55.81981%2C37.50927%3B55.85211%2C37.56426%3B55.83664%2C37.69816%3B55.81847%2C37.72924%3B55.76391%2C37.75076%3B55.70792%2C37.74598%3B55.64645%2C37.70653%3B55.62887%2C37.66827%3B55.63292%2C37.581%3B55.6478%2C37.52003%3B55.68159%2C37.46503%3B55.73829%2C37.43275&areaMin=32&hasFurniture=YES&hasRefrigerator=YES&hasWashingMachine=YES&metroTransport=ON_FOOT&renovation=EURO&renovation=DESIGNER_RENOVATION&renovation=NON_GRANDMOTHER&timeToMetro=15",
+      "pmin": 0,
+      "pmax": 52000,
+      "sid": 2,
+      "code": "111"
+    },
+    "last_msg": 2950,
+    "cnt": 0
+  }
+}
